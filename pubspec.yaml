@@ -1,0 +1,40 @@
+name: ola_map_view_flutter
+description: A Flutter plugin for integrating Ola Maps SDK. Provides interactive maps with markers, polylines, circles, polygons, bezier curves, and marker clustering.
+version: 0.1.0
+homepage: https://github.com/yourusername/ola_map_view_flutter
+repository: https://github.com/yourusername/ola_map_view_flutter
+issue_tracker: https://github.com/yourusername/ola_map_view_flutter/issues
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.3.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.0.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.ola_map_view_flutter
+        pluginClass: OlaMapViewFlutterPlugin
+
+# Publishing configuration
+topics:
+  - maps
+  - ola-maps
+  - navigation
+  - geolocation
+  - markers
+
+# Screenshots for pub.dev (add paths to screenshots)
+screenshots:
+  - description: "Ola Maps with markers and overlays"
+    path: screenshots/app_screenshot.png
