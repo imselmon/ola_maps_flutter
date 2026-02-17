@@ -1,4 +1,4 @@
-package com.example.ola_map_view_flutter
+package com.example.ola_maps_flutter
 
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel

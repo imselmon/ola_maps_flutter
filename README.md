@@ -29,8 +29,8 @@ Add this to your package's `pubspec.yaml` file:
 
 ```yaml
 dependencies:
-  ola_map_view_flutter:
-    path: path/to/ola_map_view_flutter
+  ola_maps_flutter:
+    path: path/to/ola_maps_flutter
 ```
 
 ## Android Setup
@@ -86,7 +86,7 @@ Future<void> requestLocationPermission() async {
 ### Basic Map
 
 ```dart
-import 'package:ola_map_view_flutter/ola_map_view_flutter.dart';
+import 'package:ola_maps_flutter/ola_map_view_flutter.dart';
 
 OlaMapView(
   apiKey: "YOUR_OLA_MAPS_API_KEY",
@@ -248,4 +248,4 @@ MIT License - see [LICENSE](LICENSE) file for details.
 
 ## Issues and Feedback
 
-Please file issues on the [GitHub repository](https://github.com/your-repo/ola_map_view_flutter/issues).
+Please file issues on the [GitHub repository](https://github.com/imselmon/ola_maps_flutter/issues).

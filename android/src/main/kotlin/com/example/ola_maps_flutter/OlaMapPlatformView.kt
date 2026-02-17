@@ -1,4 +1,4 @@
-package com.example.ola_map_view_flutter
+package com.example.ola_maps_flutter
 
 import android.content.Context
 import android.graphics.Color

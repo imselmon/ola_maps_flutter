@@ -1,6 +1,6 @@
 import 'package:flutter/material.dart';
 
-import 'package:ola_map_view_flutter/ola_map_view_flutter.dart';
+import 'package:ola_maps_flutter/ola_map_view_flutter.dart';
 import 'package:permission_handler/permission_handler.dart';
 
 void main() {
